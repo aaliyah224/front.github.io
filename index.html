@@ -1,0 +1,64 @@
+ 
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Página de Inicio</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-left">
+  <a href="index.html" class="nav-logo">MiSitio</a>
+  <a href="index.html" class="nav-link">Home</a>
+  <a href="about.html" class="nav-link">About Us</a>
+    </div>
+    <div class="nav-right">
+      <span id="userName" class="user-name"></span>
+      <button id="loginBtn" class="icon-btn" title="Login">
+        <span class="login-icon">🔒</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Secciones principales -->
+  <main>
+    <section id="home">
+      <h1>Bienvenido a MiSitio Aaliyah Perez Espinoza</h1>
+      <p>Recuérdame
+      Hoy me tengo que ir, mi amor
+      Recuérdame
+      No llores, por favor</p>
+    </section>
+    
+  </main>
+
+  <!-- Modal de Login COMPLETAR -->
+   <div id="loginMondal" class="modal">
+    <div class="modal-content">
+      <span class="close" id="closeModal">&times;</span>
+      <h2>Iniciar sesion</h2>
+      <form id="formLogin">
+        <input type="text" id="login" placeholder="Usuario" required>
+        <input type="password" id="password" placeholder="Contrasña" required>
+        <button type="sumbit">Enviar</button>
+      </form>
+
+    </div>
+
+   </div>
+
+   <footer style="background-color:#222; color:#fff; text-align:center; padding:15px 0; font-family:Arial, sans-serif;">
+  <p>&copy; 2025 Mi Sitio Web. Todos los derechos reservados.</p>
+  <p>
+    Aaliyah Perez Espinoza fecha: 21/oct/2025
+  </p>
+</footer>
+
+
+  <script src="app.js"></script>
+  
+</body>
+</html>
